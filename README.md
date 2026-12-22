@@ -1,8 +1,8 @@
 # ActBlue → OCPF
 
 Converts an [ActBlue](https://actblue.com) contributions CSV into
-[OCPF](https://www.ocpf.us/)-ready TSV files, grouped by deposit (Check)
-date — one file per date.
+[OCPF](https://www.ocpf.us/)-ready TSV files, grouped by deposit
+date.
 
 Everything runs in the browser. Donor data never leaves your device.
 
