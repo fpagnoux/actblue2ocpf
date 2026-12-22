@@ -6,6 +6,10 @@ date.
 
 Everything runs in the browser. Donor data never leaves your device.
 
+> Heads up: this repo is purely vibe-coded with
+> [Claude Code](https://claude.com/claude-code). Review before trusting it with a
+> real filing.
+
 ## Use
 
 1. Export contributions from ActBlue as a CSV.
