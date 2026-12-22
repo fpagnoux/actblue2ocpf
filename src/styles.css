@@ -1,0 +1,240 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  background: #f6f7f9;
+  color: #1c1e21;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #121417;
+    color: #e6e7ea;
+  }
+}
+
+.app {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  opacity: 0.7;
+}
+
+.dropzone {
+  display: block;
+  border: 2px dashed rgba(127, 127, 127, 0.5);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background: rgba(127, 127, 127, 0.05);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.dropzone:hover,
+.dropzone.dragging {
+  border-color: #4c7dff;
+  background: rgba(76, 125, 255, 0.08);
+}
+
+.dropzone input[type="file"] {
+  display: none;
+}
+
+.dropzone-hint {
+  display: block;
+  font-size: 0.9rem;
+  opacity: 0.65;
+  margin-top: 0.25rem;
+}
+
+.error {
+  background: #fde2e2;
+  color: #8a1f1f;
+  border: 1px solid #f5b4b4;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.summary {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.groups {
+  display: grid;
+  gap: 1rem;
+}
+
+.group {
+  background: white;
+  border: 1px solid rgba(127, 127, 127, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .group {
+    background: #1e2126;
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+}
+
+.group-summary {
+  padding: 0.9rem 1.25rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.group-summary::-webkit-details-marker {
+  display: none;
+}
+
+.group-summary::marker {
+  content: "";
+}
+
+.group-summary:hover {
+  background: rgba(127, 127, 127, 0.05);
+}
+
+.summary-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chevron {
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid currentColor;
+  opacity: 0.6;
+  transform: rotate(-90deg);
+  transition: transform 0.15s;
+  flex-shrink: 0;
+}
+
+.group[open] .chevron {
+  transform: rotate(0deg);
+}
+
+.summary-net {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.group-body {
+  padding: 0.25rem 1.25rem 1.1rem;
+  border-top: 1px solid rgba(127, 127, 127, 0.15);
+  margin-top: 0.1rem;
+}
+
+.group-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.95rem;
+  padding-top: 0.75rem;
+}
+
+.meta-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.meta-row .dots {
+  flex: 1 1 auto;
+  border-bottom: 1px dotted rgba(127, 127, 127, 0.45);
+  transform: translateY(-0.2em);
+  min-width: 1.5rem;
+}
+
+.group-date {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.label {
+  opacity: 0.6;
+}
+
+.amount {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.amount.net {
+  font-weight: 600;
+}
+
+button.download {
+  background: #4c7dff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button.download:hover {
+  background: #3a6ae8;
+}
+
+button.reset {
+  background: transparent;
+  border: 1px solid rgba(127, 127, 127, 0.4);
+  color: inherit;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+
+.download-icon {
+  background: transparent;
+  border: 1px solid rgba(127, 127, 127, 0.3);
+  color: inherit;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.75;
+  transition: background 0.15s, color 0.15s, opacity 0.15s,
+    border-color 0.15s;
+  flex-shrink: 0;
+}
+
+.download-icon:hover {
+  background: #4c7dff;
+  color: white;
+  border-color: #4c7dff;
+  opacity: 1;
+}
+
